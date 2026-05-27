@@ -2,3 +2,6 @@
 with open("1.txt", "r") as f:
     data=f.read()
     print(data)
+
+
+    #hh=ello
